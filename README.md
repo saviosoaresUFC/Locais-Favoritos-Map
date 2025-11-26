@@ -1,4 +1,3 @@
-[![Open in Codespaces](https://classroom.github.com/assets/launch-codespace-2972f46106e565e64193e422d61a12cf1da4916b45550586e14ef0a7c637dd04.svg)](https://classroom.github.com/open-in-codespaces?assignment_repo_id=21818711)
 # 📱 Mini-App 4: Meus locais favoritos
 
 ## 🎯 Objetivo
@@ -18,8 +17,10 @@ Introduzir o uso de **APIs externas (Google Maps)** e o **armazenamento local co
 - Integração entre Compose e componentes Android tradicionais (Mapa).
 
 
-## 🚚 Entrega
-1. Adicione screenshots ou um vídeo do aplicativo funcionando na past **entrega**
-2. Preencha o [formulário contando como foi sua experiência durante o desenvolvimento](https://forms.gle/pYsMDxDXjTPvgoD96)
-3. Faça o push para o branch criado ao aceitar o assignment
+<img width="1100" height="863" alt="LocaisFavoritosEmpty" src="https://github.com/user-attachments/assets/52d91322-d5f5-45b5-8a46-b962352cb65a" />
 
+<img width="1100" height="863" alt="LocaisFavoritosModal" src="https://github.com/user-attachments/assets/038e5c9b-d4de-409a-85c3-3dfe7bc27f29" />
+
+<img width="1100" height="863" alt="LocaisFavoritosMapeado" src="https://github.com/user-attachments/assets/d5d5903e-c855-4341-9100-1a5ad9b74d23" />
+
+<img width="1100" height="863" alt="LocaisFavoritosMapeado2" src="https://github.com/user-attachments/assets/34b39695-2fcb-4c31-9a1f-3927dbd2120d" />
